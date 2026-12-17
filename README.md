@@ -29,3 +29,9 @@ dotnet run --project tests/Rpf2CompatibilityChecks.csproj
 ```
 
 The tests use synthetic archives and never copy game assets into this repository.
+
+
+
+
+## Note:
+This is a work in progress, and will be expanded on in the future
